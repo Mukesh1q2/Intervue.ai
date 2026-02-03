@@ -1,0 +1,22 @@
+John Doe
+Software Engineer
+john.doe@example.com
+(555) 123-4567
+San Francisco, CA
+
+SUMMARY
+Experienced software engineer with 5 years of experience in React and Node.js.
+
+EXPERIENCE
+Software Engineer | Tech Corp | Jan 2020 - Present
+- Built scalable web applications using Next.js.
+- Improved site performance by 20%.
+
+Junior Developer | Startup Inc | Jan 2018 - Dec 2019
+- Developed frontend components.
+
+EDUCATION
+BS Computer Science | University of Technology | 2014 - 2018
+
+SKILLS
+React, Node.js, TypeScript, SQL

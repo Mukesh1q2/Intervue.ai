@@ -1,0 +1,17 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+/lib/generated/prisma
+
+# User requested ignores
+*.md
+!README.md
+
+# Next.js / Vercel
+.next/
+dist/
+build/
+*.log
+.vercel/
+*.tsbuildinfo

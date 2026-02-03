@@ -1,0 +1,10 @@
+
+fastapi
+uvicorn
+torch
+numpy
+scipy
+kokoro
+faster-whisper
+python-multipart
+soundfile
